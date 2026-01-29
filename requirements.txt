@@ -1,0 +1,8 @@
+requests
+beautifulsoup4
+trafilatura
+pypdf
+numpy
+faiss-cpu
+gradio
+tqdm

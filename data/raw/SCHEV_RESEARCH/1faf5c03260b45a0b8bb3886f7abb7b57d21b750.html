@@ -1,0 +1,183 @@
+ï»¿<!DOCTYPE HTML><HTML xmlns:msxsl="urn:schemas-microsoft-com:xslt" xmlns:rdXslExtension="urn:rdXslExtension"><HEAD><TITLE>Student Success Index</TITLE><META http-equiv="X-UA-Compatible" content="IE=edge" /><LINK rel="stylesheet" type="text/css" href="rdTemplate/rdInputTextDelimiter/rdInputTextDelimiter.css" /><LINK rel="stylesheet" type="text/css" href="rdTemplate/rdPopup/rdPopupPanel.css" /><LINK rel="stylesheet" type="text/css" href="_Themes/SCHEVAnalytics/Theme.css" /><LINK rel="stylesheet" type="text/css" href="_SupportFiles/apps_theme.css" /><LINK rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" /><LINK rel="stylesheet" type="text/css" href="_SupportFiles/navtheme.css" /><LINK rel="stylesheet" type="text/css" href="_SupportFiles/rptFooter.css" /><LINK rel="stylesheet" type="text/css" href="_SupportFiles/datablog.css" /><META name="lgxver" content="25.2.885.1212" /><SCRIPT type="application/javascript">(function(){if(window.external){ try {window.external.ClearOnLoad();} catch(err){return true;}; window.onerror = function myErrorHandler(errorMsg, url, lineNumber) {try{window.external.ShowMessage(errorMsg, url, lineNumber); return true;}catch(err){return false;}};}})();</SCRIPT><SCRIPT LANGUAGE="JAVASCRIPT" src="rdTemplate/rdInputTextDelimiter/rdInputTextDelimiter.js?v=25.2.885.1212"></SCRIPT><SCRIPT LANGUAGE="JAVASCRIPT" src="rdTemplate/rdYui.min.js?v=25.2.885.1212"></SCRIPT><SCRIPT LANGUAGE="JAVASCRIPT" src="rdTemplate/rdScript.min.js?v=25.2.885.1212"></SCRIPT><SCRIPT LANGUAGE="JAVASCRIPT" src="rdTemplate/rdChartCanvas.min.js?v=25.2.885.1212"></SCRIPT><SCRIPT LANGUAGE="JAVASCRIPT" src="rdTemplate/../rdDownload/rdLocalizationInfo_dce6b626-5178-4fbd-904e-e65e4852fb3b.js"></SCRIPT><SCRIPT type="application/javascript">function rdBodyLoad() {document.body.appendChild(YUI.Env.cssStampEl);
+rdShowElementsFromHistory()
+}</SCRIPT><SCRIPT type="application/javascript">function rdValidateForm() { }</SCRIPT><SCRIPT type="application/javascript"> var rdCookiePath = '/_secure--/_secure--rdCookies'; </SCRIPT><SCRIPT type="application/javascript" rdAjaxRunOnLoad="True"> Y.use('rd-inputSelectList-plugin', function(Y) { if(LogiXML.StartupScripts) { if(LogiXML.StartupScripts.onDomReady) { var currentSubscriberIndex = LogiXML.StartupScripts.onDomReady.indexOf(onDomReadyFunc); if(currentSubscriberIndex != -1) { Y.detach('domready', LogiXML.StartupScripts.onDomReady[currentSubscriberIndex]); LogiXML.StartupScripts.onDomReady.splice(currentSubscriberIndex,1); } } } function onDomReadyFunc() { var selectList = Y.one("#lbUNITID"); if (selectList) {selectList.plug(Y.LogiXML.rdInputSelectList);}var selectList = Y.one("#lbRULEID"); if (selectList) {selectList.plug(Y.LogiXML.rdInputSelectList);}var selectList = Y.one("#lbREPYEAR"); if (selectList) {selectList.plug(Y.LogiXML.rdInputSelectList);}var selectList = Y.one("#lbGENDER"); if (selectList) {selectList.plug(Y.LogiXML.rdInputSelectList);}var selectList = Y.one("#lbRACE_ETHNIC"); if (selectList) {selectList.plug(Y.LogiXML.rdInputSelectList);} }; Y.on('domready', onDomReadyFunc); if(LogiXML.StartupScripts){ if(!LogiXML.StartupScripts.onDomReady){ LogiXML.StartupScripts.onDomReady = []; } LogiXML.StartupScripts.onDomReady.push(onDomReadyFunc); } }); </SCRIPT></HEAD><BODY onload="rdBodyLoad()"><FORM NAME="rdForm" method="POST"><input type="hidden" id="rdCSRFKey1" name="rdCSRFKey" value="66cfb971-6555-481e-a30a-d1e0b3ceddd4" /><SPAN id="rdReportHeader"><DIV id="divCommonBAnner"><SPAN  id="vaCommonBanner"><script src="https://www.developer.virginia.gov/media/developer/resources/branding-bar/brandingbar.php" data-item="va_aabrandingbar" aaname="State Council of Higher Education for Virginia (SCHEV)" aatheme="aatheme-black" aaAnchorTag="https://research.schev.edu" defer="" ></script></SPAN></DIV><DIV id="schevbanner_narrow" CLASS="schevbanner"><DIV id="topList" CLASS="topList"><SPAN  CLASS="topList"><a href="https://www.schev.edu/"  title="Back to the SCHEV home page" >SCHEV</a></SPAN><SPAN  CLASS="topList">&#160;|&#160;  </SPAN><SPAN  CLASS="topList">	<a href="https://www.schev.edu/about/privacy-and-web-policy"  title="Access to read our Web Policy." >Web Policy</a></SPAN><SPAN  CLASS="topList">&#160;|&#160;
+</SPAN><SPAN  CLASS="topList"><a href="mailto:research@schev.edu" title="email to SCHEV Research webmaster.">Contact SCHEV</a> 
+</SPAN></DIV></DIV><DIV id="divBreadcrumb" CLASS=" divBreadcrumb"><SPAN>&#160;&#160;&#160;</SPAN><a href="http://www.schev.edu" onclick="NavigateCrawlerFriendly('http://www.schev.edu','','false','','',null); return false;" id="schev_link"><B>SCHEV Home</B></a><SPAN>&#160;&#160;</SPAN><SPAN CLASS="ThemeTextLarge">&gt;</SPAN><SPAN>&#160;&#160;</SPAN><SPAN id="divLinkVersion"><a href="/" onclick="NavigateCrawlerFriendly('/','','false','','',null); return false;" id="analytics_link"><B>Higher Ed Data</B></a></SPAN><SPAN>&#160;&#160;</SPAN><SPAN CLASS="ThemeTextLarge">&gt;</SPAN><SPAN>&#160;&#160;</SPAN><a href="" onclick="NavigateCrawlerFriendly('','','false','','',null); return false;" id="topic_link"><B></B></a><SPAN>&#160;&#160;</SPAN></DIV><BR /></SPAN><SPAN id="rdReportHeader-end"></SPAN><div id="rdMainBodyStart"></div><div id="rdMainBody"><DIV id="divBody" CLASS="divCenterDiv"><BR /><BR /><H1>Student Success Index</H1><BR /><BR /><DIV id="divFormControls"><TABLE><TR><TD><Label for="lbUNITID" id="lbUNITID-Caption" CLASS="rdThemeInputCaption">Please select the desired institution:</Label></TD><TD><SELECT  data-list-captions-element-id="" id="lbUNITID" NAME="lbUNITID" CLASS="rdThemeInput">
+<OPTION VALUE=""></OPTION><OPTION Row="1" VALUE="XXXALL">Grand Total, All Reporting Institutions</OPTION>
+<OPTION Row="2" VALUE="XXPRIV">Total Private, Four-Year Institutions</OPTION>
+<OPTION Row="3"  SELECTED="True" VALUE="XXTOTL">Total Public Four-Year Institutions</OPTION>
+<OPTION Row="4" VALUE="XXPUBS">Total Public Institutions</OPTION>
+<OPTION Row="5" VALUE="XXPUB2">Total Public Two-Year Institutions</OPTION>
+<OPTION Row="6" VALUE="XX8905">Virginia Community College System</OPTION>
+<OPTION Row="7" VALUE="449922">Appalachian College of Pharmacy</OPTION>
+<OPTION Row="8" VALUE="231420">Averett University</OPTION>
+<OPTION Row="9" VALUE="231536">Blue Ridge Community College</OPTION>
+<OPTION Row="10" VALUE="231554">Bluefield University</OPTION>
+<OPTION Row="11" VALUE="231581">Bridgewater College</OPTION>
+<OPTION Row="12" VALUE="232450">Brightpoint Community College</OPTION>
+<OPTION Row="13" VALUE="231697">Central Virginia Community College</OPTION>
+<OPTION Row="14" VALUE="231703">Christendom College</OPTION>
+<OPTION Row="15" VALUE="231712">Christopher Newport University</OPTION>
+<OPTION Row="16" VALUE="231882">Danville Community College</OPTION>
+<OPTION Row="17" VALUE="445869">Divine Mercy University</OPTION>
+<OPTION Row="18" VALUE="232043">Eastern Mennonite University</OPTION>
+<OPTION Row="19" VALUE="232052">Eastern Shore Community College</OPTION>
+<OPTION Row="20" VALUE="231970">Eastern Virginia Medical School (Merged w/Old Dominion U)</OPTION>
+<OPTION Row="21" VALUE="248934">ECPI University (For-Profit)</OPTION>
+<OPTION Row="22" VALUE="442806">Edward Via College of Osteopathic Medicine</OPTION>
+<OPTION Row="23" VALUE="232025">Emory &amp; Henry College</OPTION>
+<OPTION Row="24" VALUE="232089">Ferrum College</OPTION>
+<OPTION Row="25" VALUE="232186">George Mason University</OPTION>
+<OPTION Row="26" VALUE="131469">George Washington University</OPTION>
+<OPTION Row="27" VALUE="232195">Germanna Community College</OPTION>
+<OPTION Row="28" VALUE="232256">Hampden-Sydney College</OPTION>
+<OPTION Row="29" VALUE="232265">Hampton University</OPTION>
+<OPTION Row="30" VALUE="232308">Hollins University</OPTION>
+<OPTION Row="31" VALUE="232414">J Sargeant Reynolds Community College</OPTION>
+<OPTION Row="32" VALUE="232423">James Madison University</OPTION>
+<OPTION Row="33" VALUE="231837">Jefferson College of Health Sciences (Merged w/Radford U)</OPTION>
+<OPTION Row="34" VALUE="232575">Laurel Ridge Community College</OPTION>
+<OPTION Row="35" VALUE="232557">Liberty University</OPTION>
+<OPTION Row="36" VALUE="232566">Longwood University</OPTION>
+<OPTION Row="37" VALUE="232672">Mary Baldwin University</OPTION>
+<OPTION Row="38" VALUE="232706">Marymount University</OPTION>
+<OPTION Row="39" VALUE="232788">Mountain Empire Community College</OPTION>
+<OPTION Row="40" VALUE="231873">Mountain Gateway Community College</OPTION>
+<OPTION Row="41" VALUE="232867">New River Community College</OPTION>
+<OPTION Row="42" VALUE="232937">Norfolk State University</OPTION>
+<OPTION Row="43" VALUE="232946">Northern Virginia Community College</OPTION>
+<OPTION Row="44" VALUE="232982">Old Dominion University</OPTION>
+<OPTION Row="45" VALUE="233019">Patrick &amp; Henry Community College</OPTION>
+<OPTION Row="46" VALUE="233037">Paul D Camp Community College</OPTION>
+<OPTION Row="47" VALUE="233116">Piedmont Virginia Community College</OPTION>
+<OPTION Row="48" VALUE="233277">Radford University</OPTION>
+<OPTION Row="49" VALUE="233301">Randolph College</OPTION>
+<OPTION Row="50" VALUE="233295">Randolph-Macon College</OPTION>
+<OPTION Row="51" VALUE="233310">Rappahannock Community College</OPTION>
+<OPTION Row="52" VALUE="231651">Regent University</OPTION>
+<OPTION Row="53" VALUE="233338">Richard Bland College</OPTION>
+<OPTION Row="54" VALUE="233426">Roanoke College</OPTION>
+<OPTION Row="55" VALUE="233541">Shenandoah University</OPTION>
+<OPTION Row="56" VALUE="233611">Southern Virginia University</OPTION>
+<OPTION Row="57" VALUE="233639">Southside Virginia Community College</OPTION>
+<OPTION Row="58" VALUE="233648">Southwest Virginia Community College</OPTION>
+<OPTION Row="59" VALUE="233718">Sweet Briar College</OPTION>
+<OPTION Row="60" VALUE="233772">Tidewater Community College</OPTION>
+<OPTION Row="61" VALUE="232609">University of Lynchburg</OPTION>
+<OPTION Row="62" VALUE="232681">University of Mary Washington</OPTION>
+<OPTION Row="63" VALUE="233374">University of Richmond</OPTION>
+<OPTION Row="64" VALUE="234076">University of Virginia</OPTION>
+<OPTION Row="65" VALUE="233897">University of Virginia's College at Wise</OPTION>
+<OPTION Row="66" VALUE="234030">Virginia Commonwealth University</OPTION>
+<OPTION Row="67" VALUE="233903">Virginia Highlands Community College</OPTION>
+<OPTION Row="68" VALUE="233912">Virginia Intermont College (CLOSED)</OPTION>
+<OPTION Row="69" VALUE="234085">Virginia Military Institute</OPTION>
+<OPTION Row="70" VALUE="233754">Virginia Peninsula Community College</OPTION>
+<OPTION Row="71" VALUE="234155">Virginia State University</OPTION>
+<OPTION Row="72" VALUE="233921">Virginia Tech</OPTION>
+<OPTION Row="73" VALUE="234164">Virginia Union University</OPTION>
+<OPTION Row="74" VALUE="234173">Virginia Wesleyan University</OPTION>
+<OPTION Row="75" VALUE="233949">Virginia Western Community College</OPTION>
+<OPTION Row="76" VALUE="234207">Washington and Lee University</OPTION>
+<OPTION Row="77" VALUE="231624">William &amp; Mary</OPTION>
+<OPTION Row="78" VALUE="234377">Wytheville Community College</OPTION>
+</SELECT></TD></TR><TR><TD><Label for="lbRULEID" id="lbRULEID-Caption" CLASS="rdThemeInputCaption">Please select a subcohort:</Label></TD><TD><SELECT  data-list-captions-element-id="" id="lbRULEID" NAME="lbRULEID" CLASS="rdThemeInput">
+<OPTION VALUE=""></OPTION><OPTION Row="1"  SELECTED="True" VALUE="8">All, FTIC and Transfer</OPTION>
+<OPTION Row="2" VALUE="55">FTIC, Students earning 06 to 11 credits  in First Year</OPTION>
+<OPTION Row="3" VALUE="56">FTIC, Students earning 12 to 23 credits in First Year</OPTION>
+<OPTION Row="4" VALUE="57">FTIC, Students earning 24 credits or Greater in First Year</OPTION>
+<OPTION Row="5" VALUE="58">FTIC, (DE) Students earning 11 credits or Fewer in Dual Enrollment</OPTION>
+<OPTION Row="6" VALUE="59">FTIC, (DE) Students earning 12 to 23 credits in Dual Enrollment</OPTION>
+<OPTION Row="7" VALUE="60">FTIC, (DE) Students earning 24 credits or Greater in Dual Enrollment</OPTION>
+<OPTION Row="8" VALUE="61">CC Transfer Students with 15 CC credits or Fewer</OPTION>
+<OPTION Row="9" VALUE="62">CC Transfer Students with between 16  and 30 CC credits</OPTION>
+<OPTION Row="10" VALUE="63">CC Transfer Students with 31 CC credits or Greater (No AA)</OPTION>
+<OPTION Row="11" VALUE="65">All, FTIC and Transfer, Dev. Ed. Coursework w/in First Two Years</OPTION>
+<OPTION Row="12" VALUE="74">All, FTIC and Transfer, Age 17 to 19 yrs</OPTION>
+<OPTION Row="13" VALUE="75">All, FTIC and Transfer, Age 25 yrs and Older</OPTION>
+<OPTION Row="14" VALUE="76">All, FTIC and Transfer, Age 20 to 24 yrs</OPTION>
+<OPTION Row="15" VALUE="78">All, FTIC and Transfers, with Pell and Developmental Coursework</OPTION>
+<OPTION Row="16" VALUE="79">Students earning 06 credits or fewer in First Year</OPTION>
+<OPTION Row="17" VALUE="82">AA/AS Awarded Prior to Transfer, 2 or fewer years prior to Transfer</OPTION>
+<OPTION Row="18" VALUE="83">AA/AS Awarded Prior to Transfer, 2.01 to 5 years prior to Transfer</OPTION>
+<OPTION Row="19" VALUE="84">AA/AS Awarded Prior to Transfer, 5 or more years prior to Transfer</OPTION>
+<OPTION Row="20" VALUE="85">All, FTIC and Transfer, Dev. Ed. Coursework (1-9cr) w/in First Two Years</OPTION>
+<OPTION Row="21" VALUE="86">All, FTIC and Transfer, Dev. Ed. Coursework (10-18cr) w/in First Two Years</OPTION>
+<OPTION Row="22" VALUE="87">All, FTIC and Transfer, Dev. Ed. Coursework w/in First Two Years Receiving PELL, Recent HS Grads</OPTION>
+<OPTION Row="23" VALUE="90">FTIC, In-State Students with no Dual Enrollment credit</OPTION>
+<OPTION Row="24" VALUE="91">New Transfer, Students earning 06 to 11 credits  in First Year</OPTION>
+<OPTION Row="25" VALUE="92">New Transfer, Students earning 12 to 23 credits in First Year</OPTION>
+<OPTION Row="26" VALUE="93">New Transfer, Students earning 24 credits or Greater in First Year</OPTION>
+<OPTION Row="27" VALUE="217">AAS Awarded Prior to Transfer (Occ/Technical)</OPTION>
+<OPTION Row="28" VALUE="218">FTIC, Dev. Ed. Coursework (1-9cr) w/in First Two Years, Recent HS Grads</OPTION>
+<OPTION Row="29" VALUE="219">FTIC, Dev. Ed. Coursework (10-18cr) w/in First Two Years, Recent HS Grads</OPTION>
+<OPTION Row="30" VALUE="220">FTIC, Dev. Ed. Coursework w/in First Two Years Not Receiving PELL, Recent HS Grads</OPTION>
+<OPTION Row="31" VALUE="225">Students Not from Under-Represented Populations, FTIC and New Transfer, Full-Time Entry</OPTION>
+<OPTION Row="32" VALUE="226">Students from Under-Represented Populations, FTIC and New Transfer, Full-time at Entry</OPTION>
+<OPTION Row="33" VALUE="235">Students from Under-Represented Populations, FTIC and New Transfer</OPTION>
+<OPTION Row="34" VALUE="236">Students Not from Under-Represented Populations, FTIC and New Transfer</OPTION>
+<OPTION Row="35" VALUE="334">FTIC and New Transfer, AA/AAS or BA track, program-placed, FTIC are recent HS Graduates</OPTION>
+<OPTION Row="36" VALUE="335">FTIC and New Transfer, AA/AAS or BA track, program-placed, FTIC are recent HS Graduates, from Under-represented populations</OPTION>
+<OPTION Row="37" VALUE="336">FTIC and New Transfer, AA/AAS or BA track, program-placed, FTIC are recent HS Graduates, Not from Under-represented Populations</OPTION>
+<OPTION Row="38" VALUE="368">Pell Grant at Entry (All Students)</OPTION>
+<OPTION Row="39" VALUE="389">All, FTIC and Transfer</OPTION>
+<OPTION Row="40" VALUE="390">All, FTIC and Transfer, In-State</OPTION>
+<OPTION Row="41" VALUE="391">All, FTIC and Transfer, Out-of-State</OPTION>
+<OPTION Row="42" VALUE="392">All, FTIC and Transfer, In-State, from Under-Represented Populations</OPTION>
+<OPTION Row="43" VALUE="503">No Pell Grant at Entry (All Students)</OPTION>
+<OPTION Row="44" VALUE="504">All, FTIC and Transfer, International Students</OPTION>
+<OPTION Row="45" VALUE="505">All, FTIC and Transfer, Black, African American, Non-Hispanic Students</OPTION>
+<OPTION Row="46" VALUE="506">All, FTIC and Transfer, American Indian/Native American, Not Hispanic Students</OPTION>
+<OPTION Row="47" VALUE="507">All, FTIC and Transfer, Asian/Pacific Islander, Not Hispanic Students</OPTION>
+<OPTION Row="48" VALUE="508">All, FTIC and Transfer, Hispanic, All races and combinations Students</OPTION>
+<OPTION Row="49" VALUE="509">All, FTIC and Transfer, White, Not Hispanic Students</OPTION>
+<OPTION Row="50" VALUE="510">All, FTIC and Transfer, Race UNKNOWN Or Unreported, NOT Hispanic Students</OPTION>
+<OPTION Row="51" VALUE="511">All, FTIC and Transfer, Multi-Racial, NOT Hispanic Students</OPTION>
+<OPTION Row="52" VALUE="522">All, FTIC and Transfer, Age 18 to 24</OPTION>
+<OPTION Row="53" VALUE="523">All, FTIC and Transfer, Age 25 to 45</OPTION>
+<OPTION Row="54" VALUE="524">All, FTIC and Transfer, Age 46 to 65</OPTION>
+<OPTION Row="55" VALUE="532">Full-time FTIC, International Students</OPTION>
+<OPTION Row="56" VALUE="533">Full-time FTIC, Black, African American, Non-Hispanic Students</OPTION>
+<OPTION Row="57" VALUE="534">Full-time FTIC, American Indian/Native American, Not Hispanic Students</OPTION>
+<OPTION Row="58" VALUE="535">Full-time FTIC, Asian/Pacific Islander, Not Hispanic Students</OPTION>
+<OPTION Row="59" VALUE="536">Full-time FTIC, Hispanic, All races and combinations Students</OPTION>
+<OPTION Row="60" VALUE="537">Full-time FTIC, White, Not Hispanic Students</OPTION>
+<OPTION Row="61" VALUE="538">Full-time FTIC, Race UNKNOWN Or Unreported, NOT Hispanic Students</OPTION>
+<OPTION Row="62" VALUE="539">Full-time FTIC, Multi-Racial, NOT Hispanic Students</OPTION>
+</SELECT></TD></TR><TR><TD><Label for="lbREPYEAR" id="lbREPYEAR-Caption" CLASS="rdThemeInputCaption">Please select an entering student year:</Label></TD><TD><SELECT  data-list-captions-element-id="" id="lbREPYEAR" NAME="lbREPYEAR" CLASS="rdThemeInput">
+<OPTION Row="1"  SELECTED="True" VALUE="1819">2018-19</OPTION>
+<OPTION Row="2" VALUE="1718">2017-18</OPTION>
+<OPTION Row="3" VALUE="1617">2016-17</OPTION>
+<OPTION Row="4" VALUE="1516">2015-16</OPTION>
+<OPTION Row="5" VALUE="1415">2014-15</OPTION>
+<OPTION Row="6" VALUE="1314">2013-14</OPTION>
+<OPTION Row="7" VALUE="1213">2012-13</OPTION>
+<OPTION Row="8" VALUE="1112">2011-12</OPTION>
+<OPTION Row="9" VALUE="1011">2010-11</OPTION>
+<OPTION Row="10" VALUE="0910">2009-10</OPTION>
+<OPTION Row="11" VALUE="0809">2008-09</OPTION>
+<OPTION Row="12" VALUE="0708">2007-08</OPTION>
+<OPTION Row="13" VALUE="0607">2006-07</OPTION>
+<OPTION Row="14" VALUE="0506">2005-06</OPTION>
+<OPTION Row="15" VALUE="0405">2004-05</OPTION>
+<OPTION Row="16" VALUE="0304">2003-04</OPTION>
+<OPTION Row="17" VALUE="0203">2002-03</OPTION>
+<OPTION Row="18" VALUE="0102">2001-02</OPTION>
+<OPTION Row="19" VALUE="0001">2000-01</OPTION>
+<OPTION Row="20" VALUE="9900">1999-00</OPTION>
+<OPTION Row="21" VALUE="9899">1998-99</OPTION>
+<OPTION Row="22" VALUE="9798">1997-98</OPTION>
+<OPTION Row="23" VALUE="9697">1996-97</OPTION>
+<OPTION Row="24" VALUE="9596">1995-96</OPTION>
+</SELECT></TD></TR><TR><TD><Label for="lbGENDER" id="lbGENDER-Caption" CLASS="rdThemeInputCaption">Select a gender:</Label></TD><TD><SELECT  data-list-captions-element-id="" id="lbGENDER" NAME="lbGENDER" CLASS="rdThemeInput">
+<OPTION VALUE=""></OPTION><OPTION Row="1"  SELECTED="True" VALUE="9">All Students</OPTION>
+<OPTION Row="2" VALUE="1">Men</OPTION>
+<OPTION Row="3" VALUE="2">Women</OPTION>
+<OPTION Row="4" VALUE="4">Gender Unknown</OPTION>
+</SELECT></TD></TR><TR><TD><Label for="lbRACE_ETHNIC" id="lbRACE_ETHNIC-Caption" CLASS="rdThemeInputCaption">Select a student group:</Label></TD><TD><SELECT  data-list-captions-element-id="" id="lbRACE_ETHNIC" NAME="lbRACE_ETHNIC" CLASS="rdThemeInput">
+<OPTION VALUE=""></OPTION><OPTION Row="1"  SELECTED="True" VALUE="9">All Students</OPTION>
+<OPTION Row="2" VALUE="MJ">Majority Students</OPTION>
+<OPTION Row="3" VALUE="UR">Students of Color</OPTION>
+</SELECT></TD></TR></TABLE><a onclick="SubmitForm('rdPage.aspx?rdReport=gradrates.CHL02_SuccessIndex','','false','',null,null);" id="actupdatereport"><INPUT type="button" VALUE="Update" id="cmdUpdate" NAME="cmdUpdate"></INPUT></a><BR /><BR /><BR /><SPAN CLASS="ThemeHeaderLarge">Total Public Four-Year Institutions</SPAN><DIV id="divNotesNoHeight" CLASS="divNotesNoHeight"><SPAN CLASS="ThemeHeaderLarge">Student Success Index</SPAN><BR /><BR /><SPAN>The Student Success Index (SSI) provides a wholistic view of student success that goes beyond the narrow definition of the IPEDS Graduation Rate Survey (GRS) which is based on students entering as first-time in college with full-time enrollment at entry. The SSI includes part-time and transfer students and provides varying amounts of time to complete a degree or continue enrollment to be counted as success.
+Please note that not all subcohorts are available for all institutions. This is particularly true for subcohorts based on course enrollments or credits earned. For most of the history of the SCHEV student-level collections, private institutions did not submit course enrollment detail. </SPAN><BR /><BR /><SPAN CLASS="ThemeHeaderLarge">Students Entering the Institution in Fall And Spring </SPAN><BR /><SPAN CLASS="ThemeHeaderLarge">All, FTIC and Transfer (Normal Time)</SPAN><DIV id="divCHL02_SuccessIndex"><BR /><BR /><TABLE style="width:990px;table-layout:fixed;" border="0" cellspacing="0" CLASS="rdThemeDataTable ThemeTextNormal" id="NormalTimeSSI"><CAPTION id="NormalTimeSSI_Caption" CLASS="rdThemeDataTableMainHeader">Student Success Index - Total Public Four-Year Institutions</CAPTION><TR CLASS="rdThemeDataTableMainHeader"><TD COLSPAN="4" CLASS="rdThemeDataTableHeader" id="TableHeader"><SPAN ><B>Normal Time-to-Completion</B></SPAN></TD><TD ROWSPAN="13" CLASS="ThemePaddingLarger rdThemeDataTableHeader" id="SummaryNormal"><SPAN  CLASS="ThemeHeaderLarge">71%</SPAN><SPAN > of all students entering in <B>2018-19</B> either graduated within the specified number of years or were continuing their enrollment in the final year of observation.</SPAN></TD></TR><TR CLASS="rdThemeDataTableGroupHeaderRow0 ThemeTextLarge"><TD COLSPAN="2" id="hc0"><SPAN>Status at Entry</SPAN></TD><TD style="width: 100px;" id="hc1"><SPAN>Full-Time</SPAN></TD><TD style="width: 100px;" id="hc2"><SPAN>Part-Time</SPAN></TD></TR><TR CLASS="ThemeTextLarge"><TD ROWSPAN="5" CLASS="rdThemeDataTableCell" id="c1"><SPAN>First-Time in College</SPAN></TD></TR><TR CLASS="ThemeAlternatingRow ThemeTextLarge"><TD CLASS="rdThemeDataTableCell" id="c1"><SPAN>Cohort Size</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c2"><SPAN  CLASS="ThemeAlignRight">36,451</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c3"><SPAN  CLASS="ThemeAlignRight">314</SPAN></TD></TR><TR CLASS="ThemeTextLarge"><TD CLASS="rdThemeDataTableCell" id="c1"><SPAN></SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c2"><SPAN CLASS="ThemeBold">w/in 4 years</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c3"><SPAN CLASS="ThemeBold">w/in 6 years</SPAN></TD></TR><TR CLASS="ThemeTextLarge"><TD CLASS="rdThemeDataTableCell" id="c1"><SPAN>Graduates</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c2"><SPAN >19,324</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c3"><SPAN >103</SPAN></TD></TR><TR CLASS=" ThemeTextLarge"><TD CLASS="rdThemeDataTableCell" id="c1"><SPAN>Continuing Enrollment</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c2"><SPAN >8,114</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c3"><SPAN >0</SPAN></TD></TR><TR CLASS="ThemeTextLarge"><TD ROWSPAN="5" CLASS="rdThemeDataTableCell" id="c1"><SPAN>New Transfers</SPAN></TD></TR><TR CLASS="ThemeAlternatingRow ThemeTextLarge"><TD CLASS="rdThemeDataTableCell" id="c1"><SPAN>Cohort Size</SPAN></TD><TD CLASS="rdThemeDataTableCell ThemeAlignRight" id="c2"><SPAN >12,867</SPAN></TD><TD CLASS="rdThemeDataTableCell ThemeAlignRight" id="c3"><SPAN >2,644</SPAN></TD></TR><TR CLASS="ThemeTextLarge"><TD CLASS="rdThemeDataTableCell" id="c1"><SPAN></SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c2"><SPAN CLASS="ThemeBold">w/in 3 years</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c3"><SPAN CLASS="ThemeBold">w/in 5 years</SPAN></TD></TR><TR CLASS="ThemeTextLarge"><TD CLASS="rdThemeDataTableCell" id="c1"><SPAN>Graduates</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c2"><SPAN >6,981</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c3"><SPAN >1,158</SPAN></TD></TR><TR CLASS="ThemeTextLarge"><TD CLASS="rdThemeDataTableCell" id="c1"><SPAN>Continuing Enrollment</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c2"><SPAN >875</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c3"><SPAN >622</SPAN></TD></TR><TR CLASS="rdThemeDataTableGroupHeaderRow0 ThemeTextLarge"><TD COLSPAN="3" CLASS="rdThemeDataTableCell" id="c1"><SPAN CLASS="ThemeTextLarge">Student Success Index (Measure Completed)</SPAN></TD><TD CLASS="rdThemeDataTableCell" id="c3"><SPAN  CLASS="ThemeTextLarge">71%</SPAN></TD></TR><TR CLASS="ThemeTextLarge"><TD COLSPAN="5" CLASS="rdThemeDataTableMainHeader" id="tbldivider"><SPAN >&#160;</SPAN></TD></TR><TR CLASS="rdThemeDataTableMainHeader"><TD COLSPAN="4" CLASS="rdThemeDataTableHeader" id="TableHeader"><SPAN ><B>Extended Time-to-Completion</B></SPAN></TD><TD ROWSPAN="13" CLASS="ThemePaddingLarger rdThemeDataTableHeader" id="SummaryExtended"><SPAN  CLASS="ThemeTextLargest">69%</SPAN><SPAN > of all students entering in <B>2018-19</B> either graduated within the specified number of years or were continuing their enrollment in the final year of observation.</SPAN></TD></TR><TR CLASS="rdThemeDataTableGroupHeaderRow0 ThemeTextLarge"><TD COLSPAN="2" CLASS="rdThemeDataTableCell" id="hc0"><SPAN>Status at Entry</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell" id="hc1"><SPAN>Full-Time</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell" id="hc2"><SPAN>Part-Time</SPAN></TD></TR><TR CLASS="ThemeTextLarge"><TD ROWSPAN="5" CLASS="rdThemeDataTableCell" id="c1"><SPAN>First-Time in College</SPAN></TD></TR><TR CLASS="ThemeAlternatingRow ThemeTextLarge"><TD CLASS="rdThemeDataTableCell" id="c1"><SPAN>Cohort Size</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c2"><SPAN  CLASS="ThemeAlignRight">36,451</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c3"><SPAN  CLASS="ThemeAlignRight">314</SPAN></TD></TR><TR CLASS="ThemeTextLarge"><TD CLASS="rdThemeDataTableCell" id="c1"><SPAN></SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c2"><SPAN CLASS="ThemeBold">w/in 6 years</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c3"><SPAN CLASS="ThemeBold">w/in 8 years</SPAN></TD></TR><TR CLASS="ThemeTextLarge"><TD CLASS="rdThemeDataTableCell" id="c1"><SPAN>Graduates</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c2"><SPAN  CLASS="ThemeAlignRight">24,892</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c3"><SPAN  CLASS="ThemeAlignRight">103</SPAN></TD></TR><TR CLASS="ThemeTextLarge"><TD CLASS="rdThemeDataTableCell" id="c1"><SPAN>Continuing Enrollment</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c2"><SPAN  CLASS="ThemeAlignRight">0</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c3"><SPAN  CLASS="ThemeAlignRight">0</SPAN></TD></TR><TR CLASS="ThemeTextLarge"><TD ROWSPAN="5" CLASS="rdThemeDataTableCell" id="c1"><SPAN>New Transfers</SPAN></TD></TR><TR CLASS="ThemeAlternatingRow ThemeTextLarge"><TD CLASS="rdThemeDataTableCell" id="c1"><SPAN>Cohort Size</SPAN></TD><TD CLASS="rdThemeDataTableCell ThemeAlignRight" id="c2"><SPAN  CLASS="ThemeAlignRight">12,867</SPAN></TD><TD CLASS="rdThemeDataTableCell ThemeAlignRight" id="c3"><SPAN  CLASS="ThemeAlignRight">2,644</SPAN></TD></TR><TR CLASS="ThemeTextLarge"><TD CLASS="rdThemeDataTableCell" id="c1"><SPAN></SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c2"><SPAN CLASS="ThemeBold">w/in 5 years</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c3"><SPAN CLASS="ThemeBold">w/in 7 years</SPAN></TD></TR><TR CLASS="ThemeTextLarge"><TD CLASS="rdThemeDataTableCell" id="c1"><SPAN>Graduates</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c2"><SPAN  CLASS="ThemeAlignRight">8,930</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c3"><SPAN  CLASS="ThemeAlignRight">1,371</SPAN></TD></TR><TR CLASS="ThemeTextLarge"><TD CLASS="rdThemeDataTableCell" id="c1"><SPAN>Continuing Enrollment</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c2"><SPAN  CLASS="ThemeAlignRight">798</SPAN></TD><TD style="width: 100px;" CLASS="rdThemeDataTableCell ThemeAlignRight" id="c3"><SPAN  CLASS="ThemeAlignRight">0</SPAN></TD></TR><TR CLASS="rdThemeDataTableGroupHeaderRow0 ThemeTextLarge"><TD COLSPAN="3" CLASS="rdThemeDataTableCell" id="c1"><SPAN CLASS="ThemeTextLarge">Student Success Index (Measure In Progress)</SPAN></TD><TD CLASS="rdThemeDataTableCell" id="c3"><SPAN  CLASS="ThemeTextLarge">69%</SPAN></TD></TR></TABLE></DIV></DIV></DIV><BR /><DIV id="divNotes" CLASS="divCenterDiv"><SPAN id="divLegalName" CLASS="ThemeTextSmall"><SPAN ><b>Notes:</b> <br></br></SPAN><SPAN ><b>Full Legal Name -</b> </SPAN><SPAN >"Virginia Polytechnic Institute and State University" (Virginia Tech);
+"The College of William and Mary" (William & Mary)</SPAN></SPAN></DIV><BR /><BR /><SPAN id="rptFooter"><SPAN id="rptFooterLogo" onmouseover="ShowElement(this.id,'tooltip1','Show','')" onmouseout="ShowElement(this.id,'tooltip1','Hide','')"><DIV rdPopupPanel="True" rdNoElementShowHistory="True" rdLocation="Mouse" CLASS="popupPanelContainer" STYLE="display:none;" id="tooltip1"><TABLE CLASS="rdPopupPanel" id="rdPopupPanelTable_tooltip1"><TR CLASS="rdPopupContent"><TD><DIV id="PopupPanelContent"><SPAN>SCHEV Policy Analytics</SPAN><BR /><BR /></DIV></TD></TR></TABLE></DIV></SPAN><BR /></SPAN><BR /></DIV></div><div id="rdMainBodyEnd"></div><SPAN id="rdReportFooter"></SPAN><SPAN id="rdReportFooter-end"></SPAN><INPUT TYPE="HIDDEN" ID="rdShowElementHistory" NAME="rdShowElementHistory"></INPUT><rdHidden></rdHidden></FORM></BODY></HTML>
